@@ -1,0 +1,22 @@
+{
+  "devFiles": [],
+  "ampDevFiles": [],
+  "polyfillFiles": [
+    "static/chunks/dd7ca_next_dist_build_polyfills_polyfill-nomodule.js"
+  ],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [
+    "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_3e83e570._.js",
+    "static/chunks/dd7ca_next_dist_compiled_react-dom_359365a7._.js",
+    "static/chunks/dd7ca_next_dist_compiled_react-server-dom-turbopack_85ee50f3._.js",
+    "static/chunks/dd7ca_next_dist_compiled_next-devtools_index_4ae7ad27.js",
+    "static/chunks/dd7ca_next_dist_compiled_e5b6da74._.js",
+    "static/chunks/dd7ca_next_dist_client_819236e4._.js",
+    "static/chunks/dd7ca_next_dist_6639523f._.js",
+    "static/chunks/dd7ca_@swc_helpers_cjs_62e1d49c._.js",
+    "static/chunks/Área de trabalho_Contato_Next_js_estudos-next_a0ff3932._.js",
+    "static/chunks/turbopack-Área de trabalho_Contato_Next_js_estudos-next_f6aa6f1b._.js"
+  ],
+  "pages": {},
+  "ampFirstPages": []
+}

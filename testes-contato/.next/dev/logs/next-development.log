@@ -1,0 +1,55 @@
+[00:00:09.062] Server  LOG      ✓ Ready in 7.1s
+[00:00:12.470] Server  LOG      ○ Compiling / ...
+[00:00:17.246] Server  ERROR    ⨯ ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+
+
+[00:00:19.046] Browser ERROR   uncaughtError: Error: ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+
+
+[00:00:19.226] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+[00:00:19.487] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+[00:00:42.042] Browser ERROR   uncaughtError: Error: ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+
+
+[00:00:42.176] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+[00:00:42.176] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+[00:00:42.176] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+[00:01:00.791] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:01:00.792] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./Área de trabalho/Contato/Next.js/estudos-next/node_modules/next/dist/shared/lib/router/router.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:01:00.792] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:01:00.842] Server  LOG      ✓ Compiled in 0ms
+[00:01:00.916] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:06.258] Browser ERROR   uncaughtError: Error: ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+
+
+[00:01:06.392] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+[00:01:06.392] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+[00:01:06.392] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
+An issue occurred while preparing your Next.js app
+Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
+[00:01:20.823] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:22.550] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:48.950] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:35.548] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
