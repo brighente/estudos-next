@@ -1,55 +1,11 @@
-[00:00:09.062] Server  LOG      ✓ Ready in 7.1s
-[00:00:12.470] Server  LOG      ○ Compiling / ...
-[00:00:17.246] Server  ERROR    ⨯ ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-
-
-[00:00:19.046] Browser ERROR   uncaughtError: Error: ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-
-
-[00:00:19.226] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-[00:00:19.487] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-[00:00:42.042] Browser ERROR   uncaughtError: Error: ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-
-
-[00:00:42.176] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-[00:00:42.176] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-[00:00:42.176] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-[00:01:00.791] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:01:00.792] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./Área de trabalho/Contato/Next.js/estudos-next/node_modules/next/dist/shared/lib/router/router.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
-[00:01:00.792] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:01:00.842] Server  LOG      ✓ Compiled in 0ms
-[00:01:00.916] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:01:06.258] Browser ERROR   uncaughtError: Error: ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-
-
-[00:01:06.392] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-[00:01:06.392] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-[00:01:06.392] Browser ERROR   ./Área de trabalho/Contato/Next.js/estudos-next/src/app
-An issue occurred while preparing your Next.js app
-Conflicting route and page at /api/upload: route at /api/upload/route and page at /api/upload/page
-[00:01:20.823] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:01:22.550] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:01:48.950] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:02:35.548] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:00.797] Server  LOG      ✓ Ready in 565ms
+[00:00:01.203] Server  WARN     ⚠ Cross origin request detected from 172.23.16.124 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:03.351] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:28.536] Server  ERROR   Erro Fatal:  ReferenceError: file is not defined
+[00:09:53.547] Server  ERROR   Erro Fatal:  ReferenceError: file is not defined
+[00:10:46.881] Server  ERROR   Erro Fatal:  ReferenceError: file is not defined
+[00:11:13.355] Server  ERROR   Erro n8n:  "{\"code\":404,\"message\":\"The requested webhook \\\"enviar-arquivos\\\" is not registered.\",\"hint\":\"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)\",\"stacktrace\":\"ResponseError: The requested webhook \\\"enviar-arquivos\\\" is not registered.\\n    at TestWebhooks.getWebhookMethods (/home/joao/.nvm/versions/node/v22.20.0/lib/node_modules/n8n/src/webhooks/test-webhooks.ts:232:37)\\n    at TestWebhooks.executeWebhook (/home/joao/.nvm/versions/node/v22.20.0/lib/node_modules/n8n/src/webhooks/test-webhooks.ts:83:22)\\n    at WebhookRequestHandler.handleRequest (/home/joao/.nvm/versions/node/v22.20.0/lib/node_modules/n8n/src/webhooks/webhook-request-handler.ts:66:21)\\n    at /home/joao/.nvm/versions/node/v22.20.0/lib/node_modules/n8n/src/webhooks/webhook-request-handler.ts:257:3\"}"
+[00:14:13.232] Server  ERROR   Erro Fatal:  ReferenceError: arquivo is not defined
+[00:14:31.685] Server  ERROR   Erro Fatal:  ReferenceError: arquivo is not defined
+[00:14:39.832] Server  ERROR   Erro Fatal:  ReferenceError: arquivo is not defined

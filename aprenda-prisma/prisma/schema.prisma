@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Event {
+  id               String  @id @default(uuid())
+  title            String
+  details          String?
+  slug             String  @unique
+  maximunAttendees Int?    @map("maximun_attendees")
+
+  @@map("events")
+}
