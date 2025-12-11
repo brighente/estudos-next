@@ -94,7 +94,7 @@ async function POST(request) {
         const n8nFormData = new FormData();
         n8nFormData.append("file", file);
         n8nFormData.append("id_mongo", novoId);
-        const webhookUrl = 'http://localhost:5679/webhook-test/enviar-arquivos';
+        const webhookUrl = 'http://localhost:5679/webhook/enviar-arquivos';
         const n8nResponse = await fetch(webhookUrl, {
             method: 'POST',
             body: n8nFormData
